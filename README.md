@@ -103,7 +103,7 @@
 # 📄 Resume
 
 <p align="center">
-<a href="https://drive.google.com/file/d/1P_QWK9Ko4myOUa3T_cx2eV6bueGhq84J/view">
+<a href="https://drive.google.com/file/d/1Uree5mdGmRAxB2J6EwYC__s21xnUe_us/view?usp=sharing">
 <img src="https://img.shields.io/badge/View%20Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white"/>
 </a>
 </p>
